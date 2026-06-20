@@ -3,17 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Candle Co.</title>
 
   <!-- Google Font: DM Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@200;400;700&display=swap" rel="stylesheet" />
 
   <style>
     :root {
-      /* TODO: replace with your exact brand red when you have it */
-      --brand-red: #C8102E;
+      --brand-red: #c91f46;
     }
 
     * {
@@ -43,7 +41,7 @@
       flex-direction: column;
       align-items: center;
       gap: 2rem;
-      max-width: 480px;
+      max-width: 640px;
       width: 100%;
     }
 
@@ -51,6 +49,18 @@
       max-width: 240px;
       width: 100%;
       height: auto;
+    }
+
+    .intro {
+      font-size: 0.95rem;
+      font-weight: 200;
+      line-height: 2;
+      max-width: 560px;
+      text-transform: uppercase;
+    }
+
+    .intro strong {
+      font-weight: 700;
     }
 
     .links {
@@ -62,13 +72,13 @@
     }
 
     .links a {
-      font-size: 1.1rem;
-      font-weight: 500;
+      font-size: 0.75rem;
+      font-weight: 700;
       text-decoration: none;
+      text-transform: uppercase;
       color: var(--brand-red);
       background-color: #ffffff;
-      padding: 0.9rem 1.5rem;
-      border-radius: 999px;
+      padding: 1rem 1.5rem;
       transition: opacity 0.2s ease, transform 0.2s ease;
     }
 
@@ -83,12 +93,17 @@
     <!-- TODO: replace logo.png with your final logo file -->
     <img class="logo" src="logo.png" alt="Candle Co. logo" />
 
+    <p class="intro"><strong>Velas artesanales</strong> elaboradas con <strong>cera de soya</strong> 100% natural. Creadas para llenar cada espacio de calidez, aroma, y una vibra única. Cada pieza está <strong>hecha a mano</strong> con amor, ofreciendo una experiencia auténtica y llena de personalidad transformando cualquier lugar o momento en algo especial.</p>
+
     <nav class="links">
       <!-- TODO: replace catalog.pdf with your catalog file -->
-      <a href="catalog.pdf" target="_blank" rel="noopener">View Catalog</a>
+      <a href="./adaly-velas.pdf" target="_blank" rel="noopener">Ver Catálogo</a>
 
       <!-- TODO: replace with your Instagram URL -->
-      <a href="https://instagram.com/yourhandle" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://instagram.com/adalyvelas_" target="_blank" rel="noopener">Instagram</a>
+
+      <!-- Opens Instagram DMs directly to your account -->
+      <a href="https://ig.me/m/adalyvelas_" target="_blank" rel="noopener">Haz tu pedido</a>
     </nav>
   </main>
 </body>
