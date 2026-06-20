@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Candle Co.</title>
+
+  <!-- Google Font: DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      /* TODO: replace with your exact brand red when you have it */
+      --brand-red: #C8102E;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      height: 100%;
+    }
+
+    body {
+      font-family: "DM Sans", sans-serif;
+      background-color: var(--brand-red);
+      color: #ffffff;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2rem;
+      max-width: 480px;
+      width: 100%;
+    }
+
+    .logo {
+      max-width: 240px;
+      width: 100%;
+      height: auto;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      width: 100%;
+      max-width: 320px;
+    }
+
+    .links a {
+      font-size: 1.1rem;
+      font-weight: 500;
+      text-decoration: none;
+      color: var(--brand-red);
+      background-color: #ffffff;
+      padding: 0.9rem 1.5rem;
+      border-radius: 999px;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .links a:hover {
+      opacity: 0.9;
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <!-- TODO: replace logo.png with your final logo file -->
+    <img class="logo" src="logo.png" alt="Candle Co. logo" />
+
+    <nav class="links">
+      <!-- TODO: replace catalog.pdf with your catalog file -->
+      <a href="catalog.pdf" target="_blank" rel="noopener">View Catalog</a>
+
+      <!-- TODO: replace with your Instagram URL -->
+      <a href="https://instagram.com/yourhandle" target="_blank" rel="noopener">Instagram</a>
+    </nav>
+  </main>
+</body>
+</html>
