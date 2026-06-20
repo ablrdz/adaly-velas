@@ -38,6 +38,11 @@
       padding: 0;
     }
 
+    ::selection {
+      background-color: #ffffff;
+      color: var(--brand-red);
+    }
+
     html {
       /* Prevent iOS from auto-scaling text on orientation change */
       -webkit-text-size-adjust: 100%;
@@ -56,16 +61,18 @@
       /* dvh accounts for mobile browser address bars; falls back to vh */
       min-height: 100dvh;
       display: flex;
+      flex-direction: column;
       align-items: center;
-      justify-content: center;
       text-align: center;
       padding: 2rem;
     }
 
     .container {
+      flex: 1;
       display: flex;
       flex-direction: column;
       align-items: center;
+      justify-content: center;
       gap: 2rem;
       max-width: 640px;
       width: 100%;
@@ -99,6 +106,10 @@
     }
 
     .links a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
       font-size: 0.75rem;
       font-weight: 700;
       letter-spacing: 0.08em;
@@ -110,6 +121,12 @@
       transition: opacity 0.2s ease, transform 0.2s ease;
     }
 
+    .links a svg {
+      width: 1.2em;
+      height: 1.2em;
+      flex-shrink: 0;
+    }
+
     .links a:hover {
       opacity: 0.9;
       transform: translateY(-2px);
@@ -118,6 +135,15 @@
     .links a:focus-visible {
       outline: 3px solid #ffffff;
       outline-offset: 3px;
+    }
+
+    .footer {
+      margin-top: 1.5rem;
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      opacity: 0.8;
     }
 
     /* Small phones */
@@ -149,14 +175,25 @@
 
     <nav class="links">
       <!-- TODO: replace catalog.pdf with your catalog file -->
-      <a href="./adaly-velas.pdf" target="_blank" rel="noopener">Ver Catálogo</a>
+      <a href="./adaly-velas.pdf" target="_blank" rel="noopener">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg>
+        Ver Catálogo
+      </a>
 
       <!-- Instagram profile -->
-      <a href="https://www.instagram.com/adalyvelas_" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.instagram.com/adalyvelas_" target="_blank" rel="noopener">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+        Instagram
+      </a>
 
       <!-- Opens Instagram DMs directly to your account -->
-      <a href="https://ig.me/m/adalyvelas_" target="_blank" rel="noopener">Haz tu pedido</a>
+      <a href="https://ig.me/m/adalyvelas_" target="_blank" rel="noopener">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg>
+        Haz tu pedido
+      </a>
     </nav>
   </main>
+
+  <footer class="footer">Adaly Velas 2026</footer>
 </body>
 </html>
