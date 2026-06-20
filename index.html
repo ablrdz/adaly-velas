@@ -1,8 +1,23 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Adaly Velas — Velas artesanales de cera de soya</title>
+  <meta name="description" content="Velas artesanales elaboradas con cera de soya 100% natural, hechas a mano para llenar cada espacio de calidez, aroma y una vibra única." />
+
+  <!-- Favicon (uses the logo) -->
+  <link rel="icon" href="favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="favicon.png" />
+  <meta name="theme-color" content="#c91f46" />
+
+  <!-- Social share preview (Open Graph / Twitter) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Adaly Velas — Velas artesanales de cera de soya" />
+  <meta property="og:description" content="Velas artesanales elaboradas con cera de soya 100% natural, hechas a mano con amor." />
+  <meta property="og:image" content="logo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
 
   <!-- Google Font: DM Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -20,6 +35,12 @@
       padding: 0;
     }
 
+    html {
+      /* Prevent iOS from auto-scaling text on orientation change */
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+    }
+
     html, body {
       height: 100%;
     }
@@ -29,6 +50,8 @@
       background-color: var(--brand-red);
       color: #ffffff;
       min-height: 100vh;
+      /* dvh accounts for mobile browser address bars; falls back to vh */
+      min-height: 100dvh;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -57,6 +80,7 @@
       line-height: 2;
       max-width: 560px;
       text-transform: uppercase;
+      letter-spacing: 0.05em;
     }
 
     .intro strong {
@@ -74,6 +98,7 @@
     .links a {
       font-size: 0.75rem;
       font-weight: 700;
+      letter-spacing: 0.08em;
       text-decoration: none;
       text-transform: uppercase;
       color: var(--brand-red);
@@ -86,12 +111,37 @@
       opacity: 0.9;
       transform: translateY(-2px);
     }
+
+    .links a:focus-visible {
+      outline: 3px solid #ffffff;
+      outline-offset: 3px;
+    }
+
+    /* Small phones */
+    @media (max-width: 480px) {
+      body {
+        padding: 1.5rem;
+      }
+
+      .container {
+        gap: 1.5rem;
+      }
+
+      .logo {
+        max-width: 200px;
+      }
+
+      .intro {
+        font-size: 0.9rem;
+        line-height: 1.9;
+      }
+    }
   </style>
 </head>
 <body>
   <main class="container">
     <!-- TODO: replace logo.png with your final logo file -->
-    <img class="logo" src="logo.png" alt="Candle Co. logo" />
+    <img class="logo" src="logo.png" alt="Adaly Velas" width="240" height="153" />
 
     <p class="intro"><strong>Velas artesanales</strong> elaboradas con <strong>cera de soya</strong> 100% natural. Creadas para llenar cada espacio de calidez, aroma, y una vibra única. Cada pieza está <strong>hecha a mano</strong> con amor, ofreciendo una experiencia auténtica y llena de personalidad transformando cualquier lugar o momento en algo especial.</p>
 
@@ -99,8 +149,8 @@
       <!-- TODO: replace catalog.pdf with your catalog file -->
       <a href="./adaly-velas.pdf" target="_blank" rel="noopener">Ver Catálogo</a>
 
-      <!-- TODO: replace with your Instagram URL -->
-      <a href="https://instagram.com/adalyvelas_" target="_blank" rel="noopener">Instagram</a>
+      <!-- Instagram profile -->
+      <a href="https://www.instagram.com/adalyvelas_" target="_blank" rel="noopener">Instagram</a>
 
       <!-- Opens Instagram DMs directly to your account -->
       <a href="https://ig.me/m/adalyvelas_" target="_blank" rel="noopener">Haz tu pedido</a>
