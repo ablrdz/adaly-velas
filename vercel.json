@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/catalogo", "destination": "/catalogo.pdf" }
+  ],
+  "redirects": [
+    { "source": "/catalogo.pdf", "destination": "/catalogo", "permanent": true }
+  ]
+}
